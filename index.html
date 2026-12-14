@@ -255,6 +255,22 @@
     .stat span { font-size: 14px; color: var(--slate); font-weight: 500; }
 
     /* ════════════════════════════════
+       TESTIMONIALS
+    ════════════════════════════════ */
+    .testimonials { background: var(--paper); border-bottom: 2px solid var(--ink); padding: 72px 32px; }
+    .testimonials-inner { max-width: 1000px; margin: 0 auto; }
+    .testimonials-inner .sec-h2 { margin-bottom: 48px; }
+    .testimonials-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 24px; }
+    .tcard { background: white; border: 2px solid var(--ink); border-radius: 20px; padding: 36px 32px 28px; display: flex; flex-direction: column; justify-content: space-between; box-shadow: 4px 4px 0 rgba(22,22,29,0.10); }
+    .tcard-quote { font-family: var(--fb); font-size: 17px; line-height: 1.75; color: rgba(22,22,29,0.78); margin-bottom: 28px; position: relative; padding-top: 8px; }
+    .tcard-quote::before { content: '\201C'; font-family: var(--fd); font-size: 72px; font-weight: 800; line-height: 0.6; color: var(--lavender); display: block; margin-bottom: 16px; }
+    .tcard-byline { display: flex; align-items: center; gap: 12px; border-top: 1px solid rgba(22,22,29,0.08); padding-top: 20px; }
+    .tcard-dot { width: 36px; height: 36px; border-radius: 50%; flex-shrink: 0; border: 2px solid var(--ink); }
+    .tcard-name { font-family: var(--fd); font-weight: 800; font-size: 15px; letter-spacing: -0.01em; color: var(--ink); }
+    .tcard-company { font-family: var(--fb); font-size: 12px; font-weight: 500; letter-spacing: 0.06em; text-transform: uppercase; color: var(--slate); margin-top: 2px; }
+    @media (max-width: 700px) { .testimonials-grid { grid-template-columns: 1fr; } }
+
+    /* ════════════════════════════════
        FOLLOW US — coral
     ════════════════════════════════ */
     .follow { background: var(--coral); border-bottom: 2px solid var(--ink); padding: 72px 32px; text-align: center; }
@@ -500,10 +516,14 @@
             <div class="pc-img pc-img-photo" style="background-image: url('brand_assets/merit-company.png'); background-size: 100% auto; background-position: top center;"></div>
             <div class="pc-label">The Merit Company<span>Corporate</span></div>
           </a>
-          <div class="pc pc-tel lg">
-            <div class="pc-img"></div>
+          <a class="pc pc-tel lg" href="https://the-kundalini-club.vercel.app" target="_blank" rel="noopener noreferrer">
+            <div class="pc-img pc-img-photo" style="background-image: url('brand_assets/kundalini-club.png'); background-size: 100% auto; background-position: top center;"></div>
             <div class="pc-label">The Kundalini Club<span>Wellness</span></div>
-          </div>
+          </a>
+          <a class="pc pc-ink lg" href="#" target="_blank" rel="noopener noreferrer">
+            <div class="pc-img pc-img-photo" style="background-image: url('brand_assets/aucta-academy.png'); background-size: 100% auto; background-position: top center;"></div>
+            <div class="pc-label">Aucta Academy<span>Nonprofit / Education</span></div>
+          </a>
           <div class="pc pc-lav lg">
             <div class="pc-img"></div>
             <div class="pc-label">Follow The Whim<span>Course Page</span></div>
@@ -544,6 +564,36 @@
           <p>Most websites get one without the other. I think like a marketer and feel like an artist, so I can build you a site that's both! I aim to build sites that are beautiful, unique to you, and built to bring in clients.</p>
           <p>Fast, joyfully collaborative, people-forward, and jargon-free. I explain everything in plain language, will review edits with you at every stage, and won't stop until the result is exactly what we set out to make.</p>
           <div style="text-align: right; margin-top: 44px;"><a href="mailto:plotandpalettestudio@gmail.com?subject=New%20project%20inquiry" class="btn btn-ink">Create with me →</a></div>
+        </div>
+      </div>
+    </section>
+
+    <div class="strip-marquee"></div>
+    <!-- TESTIMONIALS -->
+    <section class="testimonials">
+      <div class="testimonials-inner">
+        <h2 class="sec-h2">What Clients Say</h2>
+        <div class="testimonials-grid">
+          <div class="tcard">
+            <p class="tcard-quote">Working with Jillie was such a thrill! She has a one-of-a-kind creative mind, and she brings all of it to website design. When she helped build the website for my company, she pushed us to get clear on our brand and what we stand for, so the site would reflect our mission and the experience we give our clients. I absolutely recommend Plot &amp; Palette for small business owners who need help building their website.</p>
+            <div class="tcard-byline">
+              <div class="tcard-dot" style="background: var(--lavender);"></div>
+              <div>
+                <div class="tcard-name">Maggie</div>
+                <div class="tcard-company">Heirloom Productions</div>
+              </div>
+            </div>
+          </div>
+          <div class="tcard">
+            <p class="tcard-quote">Plot &amp; Palette was so helpful in building our website. With a team of just three people, being able to hand the website off to capable hands freed me up to focus on what I do best. Working with Jillie was easy, enjoyable, and exactly what we needed.</p>
+            <div class="tcard-byline">
+              <div class="tcard-dot" style="background: var(--teal);"></div>
+              <div>
+                <div class="tcard-name">Liam</div>
+                <div class="tcard-company">Heirloom Productions</div>
+              </div>
+            </div>
+          </div>
         </div>
       </div>
     </section>
